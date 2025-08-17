@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>歯磨きイヤイヤの本当の原因はママの心にあった！ | インタラクティブ体験</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Warm Harmony -->
+    <!-- Application Structure Plan: アプリケーションは3つの主要セクションで構成されます。1.「あなたの心を映す鏡」：ユーザーが自己診断的に3つの深層意識パターンを発見できるインタラクティブなカードセクション。2.「魔法の言葉ワークショップ」：電子書籍の中核的な教えであるアファメーションへの変換を、ユーザーがボタンクリックで能動的に体験できるツール。3.「未来への贈り物」：ポジティブな行動変容を促すための、視覚的で心に残るまとめ。この段階的な構造は、ユーザーを「共感→自己発見→実践→動機付け」という自然な心理的プロセスに導き、情報の定着と行動変容を最大化するために設計されました。 -->
+    <!-- Visualization & Content Choices: 1.深層意識の提示 -> Goal:自己発見 -> Viz:クリックで詳細が表示されるカード -> Interaction:クリック -> Justification:受動的なテキスト閲覧ではなく、能動的な発見を促し、内容への没入感を高めるため。 2.アファメーション変換 -> Goal:実践的学習 -> Viz:テキストが動的に変化するジェネレーター -> Interaction:ボタンクリック -> Justification:本書の最も重要なテクニックを、ゲーム感覚で楽しく体験・習得できるようにするため。 3.未来のビジョン -> Goal:動機付け -> Viz:アイコン付きのグリッドレイアウト -> Interaction:ホバーエフェクト -> Justification:ポジティブな未来像を簡潔かつ魅力的に提示し、読了後の行動意欲を高めるため。 -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #FFFBF5;
+            color: #57534E;
+        }
+        .nav-link {
+            transition: all 0.3s ease;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link.active, .nav-link:hover {
+            color: #F59E0B;
+            border-bottom-color: #F59E0B;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .content-section {
+            display: none;
+        }
+        .content-section.active {
+            display: block;
+        }
+        .transform-button {
+            transition: all 0.3s ease;
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-amber-600 mb-2">歯磨きイヤイヤの本当の原因はママの心にあった！</h1>
+            <p class="text-lg text-stone-600">〜鏡の法則で我が子が変わる「心の磨き方」インタラクティブ体験〜</p>
+        </header>
+
+        <nav class="flex justify-center border-b-2 border-amber-100 mb-12">
+            <a href="#mirror" class="nav-link active text-lg font-bold py-3 px-4 md:px-6" data-section="mirror">あなたの心を映す鏡</a>
+            <a href="#workshop" class="nav-link text-lg font-bold py-3 px-4 md:px-6" data-section="workshop">魔法の言葉ワークショップ</a>
+            <a href="#gift" class="nav-link text-lg font-bold py-3 px-4 md:px-6" data-section="gift">未来への贈り物</a>
+        </nav>
+
+        <main>
+            <!-- Section 1: The Mirror -->
+            <section id="mirror" class="content-section active fade-in">
+                <div class="text-center mb-10">
+                    <h2 class="text-2xl font-bold text-amber-700 mb-4">第1章: なぜ、うちの子は歯を磨かないの？</h2>
+                    <p class="text-stone-600 leading-relaxed max-w-2xl mx-auto">
+                        お子さんの「イヤ！」は、実はあなたの心を映す鏡です。歯磨きへの抵抗は、あなた自身の心の奥深くにある感情のサインかもしれません。以下の3つのカードをタップして、ご自身の中に心当たりがないか、探ってみましょう。
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="card bg-white p-6 rounded-xl shadow-md cursor-pointer" onclick="toggleDetail('detail-1')">
+                        <h3 class="text-xl font-bold text-amber-800 mb-3 text-center">① 面倒くさがりな自分</h3>
+                        <p id="summary-1" class="text-stone-600 text-center">「あー、面倒だな…」が口癖になっていませんか？</p>
+                        <div id="detail-1" class="hidden mt-4 text-sm text-stone-500 transition-all duration-500">
+                            <p>日々の家事や自分のことに対して「後回しにしたい」と感じるその気持ち。お子さんはそのエネルギーを敏感に感じ取り、「歯磨きは面倒なもの」と全身で表現しているのかもしれません。</p>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl shadow-md cursor-pointer" onclick="toggleDetail('detail-2')">
+                        <h3 class="text-xl font-bold text-amber-800 mb-3 text-center">② 管理されるのが嫌いな自分</h3>
+                        <p id="summary-2" class="text-stone-600 text-center">「私のやり方でやりたい！」と思っていませんか？</p>
+                        <div id="detail-2" class="hidden mt-4 text-sm text-stone-500 transition-all duration-500">
+                            <p>「じっとしてて！」という仕上げ磨きは、お子さんにとって「管理・束縛」そのもの。あなたの「自由にやりたい」という深層意識が、お子さんの「ママにコントロールされたくない！」という抵抗として現れています。</p>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl shadow-md cursor-pointer" onclick="toggleDetail('detail-3')">
+                        <h3 class="text-xl font-bold text-amber-800 mb-3 text-center">③ 健康管理に無関心な自分</h3>
+                        <p id="summary-3" class="text-stone-600 text-center">「自分のことは後回し」が当たり前になっていませんか？</p>
+                        <div id="detail-3" class="hidden mt-4 text-sm text-stone-500 transition-all duration-500">
+                            <p>自分の健康診断を先延ばしにしたり、疲れを放置したり…。自分自身の体を大切にすることを軽視する在り方が、お子さんの「歯の健康なんてどうでもいい」という態度に繋がっている可能性があります。</p>
+                        </div>
+                    </div>
+                </div>
+                 <p class="text-center mt-10 text-stone-500 text-sm">※カードをクリックすると詳細が表示されます。</p>
+            </section>
+
+            <!-- Section 2: The Workshop -->
+            <section id="workshop" class="content-section fade-in">
+                <div class="text-center mb-10">
+                    <h2 class="text-2xl font-bold text-amber-700 mb-4">第2章: 「命令」を「誓い」に変える魔法</h2>
+                    <p class="text-stone-600 leading-relaxed max-w-2xl mx-auto">
+                        子どもに言いがちな言葉は、実はすべて自分へのメッセージ。下のボタンを押して、ネガティブな「命令」が、未来を作るポジティブな「誓い（アファメーション）」に変わるのを体験してみましょう。
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg max-w-xl mx-auto">
+                    <div class="mb-6 text-center">
+                        <p class="text-sm text-stone-500 mb-1">もし、あなたが子どもにこう言いたくなったら…</p>
+                        <p id="scolding-text" class="text-xl font-bold text-red-500 h-8">「ちゃんと磨きなさい！」</p>
+                    </div>
+                    
+                    <div class="flex justify-center items-center mb-6">
+                        <span class="text-2xl text-amber-500">↓</span>
+                    </div>
+
+                    <div class="mb-8 text-center">
+                        <p class="text-sm text-stone-500 mb-1">その言葉を、自分への「誓い」に変えてみましょう</p>
+                        <p id="affirmation-text" class="text-xl font-bold text-green-600 h-8">「私は、自分の心と体を丁寧に扱います」</p>
+                    </div>
+
+                    <div class="text-center">
+                        <button id="transform-button" class="transform-button bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full shadow-md hover:shadow-lg">
+                            他の言葉も見てみる ✨
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: The Gift -->
+            <section id="gift" class="content-section fade-in">
+                <div class="text-center mb-10">
+                    <h2 class="text-2xl font-bold text-amber-700 mb-4">第3章: 親こそが最高のお手本</h2>
+                    <p class="text-stone-600 leading-relaxed max-w-2xl mx-auto">
+                        あなたの心が整えば、次に行動で示しましょう。「こうしなさい」と100回言うより、あなたが楽しそうに実践する姿が、子どもの心を動かします。歯磨き習慣は、お子さんへの一生ものの贈り物です。
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="card bg-white p-6 rounded-xl">
+                        <p class="text-5xl mb-4">🎶</p>
+                        <h3 class="text-xl font-bold text-amber-800 mb-2">楽しむ姿を見せる</h3>
+                        <p class="text-stone-600">お気に入りの音楽をかけながら、ママが先に楽しそうに歯磨き。「気持ちいいね！」その一言が子どもの好奇心を育てます。</p>
+                    </div>
+                    <div class="card bg-white p-6 rounded-xl">
+                        <p class="text-5xl mb-4">🌱</p>
+                        <h3 class="text-xl font-bold text-amber-800 mb-2">自己管理能力を育てる</h3>
+                        <p class="text-stone-600">歯磨きは、人生で最初の自己管理トレーニング。この習慣が、将来の学習意欲や計画性を育む土台となります。</p>
+                    </div>
+                    <div class="card bg-white p-6 rounded-xl">
+                        <p class="text-5xl mb-4">🎁</p>
+                        <h3 class="text-xl font-bold text-amber-800 mb-2">一生ものの贈り物を</h3>
+                        <p class="text-stone-600">あなたが自分を大切にする姿は、子どもの未来を輝かせる最高のギフト。心と体を整える大切さを、背中で伝えましょう。</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t-2 border-amber-100">
+            <p class="text-amber-800 font-bold text-xl mb-4">さあ、最高の笑顔で「一緒に」磨こう！</p>
+            <p class="text-stone-500">このインタラクティブ体験が、あなたの「歯磨き戦争」を終わらせる一助となれば幸いです。</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('.content-section');
+
+        function showSection(sectionId) {
+            sections.forEach(section => {
+                if (section.id === sectionId) {
+                    section.classList.add('active');
+                } else {
+                    section.classList.remove('active');
+                }
+            });
+
+            navLinks.forEach(link => {
+                if (link.dataset.section === sectionId) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const sectionId = e.target.dataset.section;
+                showSection(sectionId);
+                window.history.pushState(null, '', `#${sectionId}`);
+            });
+        });
+        
+        function handleInitialLoad() {
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                showSection(hash);
+            } else {
+                showSection('mirror');
+            }
+        }
+
+        window.addEventListener('popstate', handleInitialLoad);
+        document.addEventListener('DOMContentLoaded', handleInitialLoad);
+
+
+        function toggleDetail(detailId) {
+            const detailElement = document.getElementById(detailId);
+            detailElement.classList.toggle('hidden');
+        }
+
+        const affirmations = [
+            { scolding: "ちゃんと磨きなさい！", affirmation: "私は、自分の心と体を丁寧に扱います" },
+            { scolding: "早くやりなさい！", affirmation: "私は、やるべきことを最適なタイミングで実行します" },
+            { scolding: "サボらないで！", affirmation: "私は、自分の健康と未来のために、必要な努力を惜しみません" },
+            { scolding: "毎日続けなさい！", affirmation: "私は、価値ある習慣を毎日楽しく続けます" },
+            { scolding: "もっと丁寧にやりなさい！", affirmation: "私は、物事を心を込めて丁寧に行います" }
+        ];
+
+        let currentAffirmationIndex = 0;
+        const scoldingText = document.getElementById('scolding-text');
+        const affirmationText = document.getElementById('affirmation-text');
+        const transformButton = document.getElementById('transform-button');
+
+        transformButton.addEventListener('click', () => {
+            currentAffirmationIndex = (currentAffirmationIndex + 1) % affirmations.length;
+            
+            scoldingText.classList.remove('fade-in');
+            affirmationText.classList.remove('fade-in');
+
+            void scoldingText.offsetWidth;
+            void affirmationText.offsetWidth;
+
+            scoldingText.textContent = affirmations[currentAffirmationIndex].scolding;
+            affirmationText.textContent = affirmations[currentAffirmationIndex].affirmation;
+            
+            scoldingText.classList.add('fade-in');
+            affirmationText.classList.add('fade-in');
+        });
+    </script>
+
+</body>
+</html>
